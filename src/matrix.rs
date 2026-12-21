@@ -62,6 +62,18 @@ impl Matrix {
         return self.fill(1.0);
     }
 
+    // identity()
+
+    // transpose()
+
+    // matmul()
+
+    // add()
+
+    // reshape()
+
+    // normalize
+
 }
 
 impl fmt::Display for Matrix {
